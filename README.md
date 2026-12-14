@@ -80,3 +80,8 @@ cp -r xhs-hands-on-posting ~/.claude/skills/
 
 MIT。免费样本——更完整的创作者包（B站、封面赛马、系列规划、
 评论 FAQ）Petalworks 正在做。
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=other&source=github-free-skill-sample) — one welcome email, then only real news. No spam, unsubscribe anytime.
